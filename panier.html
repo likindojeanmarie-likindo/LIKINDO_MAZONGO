@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Panier</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body onload="afficherPanier()">
+
+<header>
+    <h1>Votre Panier</h1>
+    <nav>
+        <a href="index.html">Accueil</a>
+        <a href="produits.html">Produits</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+</section>
+
+<section class="panier-container">
+    <table>
+        <thead>
+            <tr>
+                <th>Produit</th>
+                <th>Prix</th>
+                <th>Quantité</th>
+                <th>Total</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+        <tbody id="panier-body">
+        </tbody>
+    </table>
+
+    <h2 id="total-general">Total : 0$</h2>
+    <button onclick="viderPanier()" class="btn-danger">Vider le panier</button>
+</section>
+
+
+<footer>
+    <p>© 2026 Boutique Ordinateurs</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
